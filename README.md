@@ -20,6 +20,7 @@ const kaua = {
   papel: "Líder de Customer Success",
   carteira: { mrr: "~R$ 2 mi", clientes: "1.200+ (maioria escritórios contábeis)" },
   retencaoDeReceita2026: "95%+",
+  casoRecente: "análise de cancelamentos com IA, apresentada no CS Summit (nov/2026)",
   estudando: "Ciências Econômicas @ UEL",
   fundador: "mwllo.dev — estúdio de criação de sites",
   interesses: ["Dados", "CS Ops", "IA", "Tech"],
@@ -33,6 +34,7 @@ const kaua = {
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-0F766E?style=flat-square&logo=databricks&logoColor=white)
@@ -45,8 +47,11 @@ const kaua = {
 | Projeto | O que é |
 |---|---|
 | 🧱 **[mwllo.dev](https://mwllo.dev)** | Estúdio de criação de sites sob medida — veja os [exemplos](https://exemplos.mwllo.dev) |
-| ✍️ **[kaua-melo.com](https://kaua-melo.com)** | Meu canto pessoal: economia, tecnologia, IA e CS |
+| ✍️ **[kaua-melo.com](https://kaua-melo.com)** | Notas sem pressa: economia, tecnologia, IA e CS |
 | 📁 **[portfolio.kaua-melo.com](https://portfolio.kaua-melo.com)** | Portfólio profissional |
+| 📈 **[Mercado Vivo](https://mercadovivo.kaua-melo.com)** | Simulador econômico: compradores e vendedores negociam em tempo real, e o preço emerge |
+| 🎨 **[Renasc](https://renasc.kaua-melo.com)** | Jornada pelo Renascimento, entre arte, estoicismo e pensamento econômico |
+| 🧰 **[skills](https://github.com/meninbom/skills)** | Skills abertas para agentes (Claude, Cursor, Codex): landing pages, geração de imagem e microinterações |
 
 ### 🧩 Apps que fiz para uso próprio
 
@@ -56,7 +61,7 @@ Ferramentas que comecei para resolver coisas do meu dia a dia. O código está a
 |---|---|
 | 📓 **[Caderno](https://github.com/meninbom/caderno-desktop)** | App de anotações para Windows com tarefas, calendário, clipper e transcrição de áudio local |
 | 🎼 **[Orquestra](https://github.com/meninbom/orquestra)** | Quadro branco para desenhar e apresentar diagramas animados, no navegador ou no Windows |
-| 📸 **[Capturo](https://github.com/meninbom/capturo)** | Ferramenta de print para Windows no estilo Lightshot, num `.exe` de 80 KB |
+| 📸 **[Capturo](https://github.com/meninbom/capturo)** | Print, OCR e gravação de GIF/vídeo para Windows, no estilo Lightshot, num único `.exe` |
 
 ### 📫 Bora conversar
 
