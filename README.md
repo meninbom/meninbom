@@ -4,69 +4,89 @@
   <img alt="Kauã Melo — terminal" src="./assets/header-dark.svg" width="100%">
 </picture>
 
-<img align="right" src="./assets/avatar.png" width="190" alt="Avatar anime do Kauã">
+<br>
 
-### Oi, eu sou o Kauã 👋
+<img align="right" src="./assets/avatar.png" width="184" alt="Avatar do Kauã Melo">
 
-Lidero **Customer Success** e vivo no cruzamento entre **dados, operações e tecnologia**.
-Estudo **Ciências Econômicas** na UEL e, nas horas vagas, construo sites no **[mwllo.dev](https://mwllo.dev)**.
+### Kauã Melo
 
-<sub>🇺🇸 Customer Success lead, economics student and web builder. Data-driven, AI-curious.</sub>
+Lidero Customer Success numa carteira de mais de 1.200 clientes (~R$ 2 mi em MRR) e estudo Ciências Econômicas na UEL. Boa parte do meu trabalho junta dados, operação e IA aplicada a problema real, como a análise de cancelamentos que levei pro CS Summit em novembro de 2026.
+
+Fora do expediente, toco o **[mwllo.dev](https://mwllo.dev)**, onde desenho e construo sites sob medida, e programo ferramentas próprias para resolver o que me incomoda no dia a dia.
+
+<sub>Customer Success lead, economics student at UEL and web builder based in Londrina, Brazil.</sub>
 
 <br clear="right">
 
-```ts
-const kaua = {
-  papel: "Líder de Customer Success",
-  carteira: { mrr: "~R$ 2 mi", clientes: "1.200+ (maioria escritórios contábeis)" },
-  retencaoDeReceita2026: "95%+",
-  casoRecente: "análise de cancelamentos com IA, apresentada no CS Summit (nov/2026)",
-  estudando: "Ciências Econômicas @ UEL",
-  fundador: "mwllo.dev — estúdio de criação de sites",
-  interesses: ["Dados", "CS Ops", "IA", "Tech"],
-  offline: ["Santos FC 🐳", "Counter-Strike 🎯", "Anime", "Leitura"],
-  lendo: "Antifrágil — Nassim Nicholas Taleb",
-};
-```
+<br>
 
-### 🛠️ Ferramentas que aparecem nos meus repos
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/telemetry-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/telemetry-light.svg">
+  <img alt="Painel de telemetria e perfil de Kauã Melo" src="./assets/telemetry-dark.svg" width="100%">
+</picture>
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-0F766E?style=flat-square&logo=databricks&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+<br>
 
-### 🚧 No que estou construindo
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg">
+  <img alt="" src="./assets/divider-dark.svg" width="100%">
+</picture>
+
+### Vitrine
+
+<p align="center">
+  <img src="./assets/showcase.gif" alt="Vitrine animada dos projetos: mwllo.dev, Mercado Vivo, Renasc, Orquestra, Capturo e skills" width="100%">
+</p>
+
+### Projetos
 
 | Projeto | O que é |
 |---|---|
-| 🧱 **[mwllo.dev](https://mwllo.dev)** | Estúdio de criação de sites sob medida — veja os [exemplos](https://exemplos.mwllo.dev) |
-| ✍️ **[kaua-melo.com](https://kaua-melo.com)** | Notas sem pressa: economia, tecnologia, IA e CS |
-| 📁 **[portfolio.kaua-melo.com](https://portfolio.kaua-melo.com)** | Portfólio profissional |
-| 📈 **[Mercado Vivo](https://mercadovivo.kaua-melo.com)** | Simulador econômico: compradores e vendedores negociam em tempo real, e o preço emerge |
-| 🎨 **[Renasc](https://renasc.kaua-melo.com)** | Jornada pelo Renascimento, entre arte, estoicismo e pensamento econômico |
-| 🧰 **[skills](https://github.com/meninbom/skills)** | Skills abertas para agentes (Claude, Cursor, Codex): landing pages, geração de imagem e microinterações |
+| **[mwllo.dev](https://mwllo.dev)** | Estúdio de sites sob medida. Alguns projetos publicados em [exemplos.mwllo.dev](https://exemplos.mwllo.dev). |
+| **[kaua-melo.com](https://kaua-melo.com)** | Site pessoal com textos sobre economia, tecnologia, IA e CS. |
+| **[portfolio.kaua-melo.com](https://portfolio.kaua-melo.com)** | Portfólio profissional. |
+| **[Mercado Vivo](https://mercadovivo.kaua-melo.com)** | Simulador de mercado onde compradores e vendedores negociam em tempo real e o preço se forma sozinho. |
+| **[Renasc](https://renasc.kaua-melo.com)** | Projeto interativo sobre Renascimento, arte, estoicismo e história econômica. |
+| **[skills](https://github.com/meninbom/skills)** | Coleção aberta de skills para Claude, Cursor e Codex: landing pages, geração de imagem e microinterações. |
 
-### 🧩 Apps que fiz para uso próprio
+### Apps e ferramentas open source
 
-Ferramentas que comecei para resolver coisas do meu dia a dia. O código está aberto.
+Coisas que fiz para uso próprio e deixei com o código aberto.
 
-| App | O que é |
+| Projeto | O que é |
 |---|---|
-| 📓 **[Caderno](https://github.com/meninbom/caderno-desktop)** | App de anotações para Windows com tarefas, calendário, clipper e transcrição de áudio local |
-| 🎼 **[Orquestra](https://github.com/meninbom/orquestra)** | Quadro branco para desenhar e apresentar diagramas animados, no navegador ou no Windows |
-| 📸 **[Capturo](https://github.com/meninbom/capturo)** | Print, OCR e gravação de GIF/vídeo para Windows, no estilo Lightshot, num único `.exe` |
+| **[Orquestra](https://github.com/meninbom/orquestra)** | Quadro branco local para desenhar e apresentar diagramas animados, no navegador ou como app Windows. |
+| **[Capturo](https://github.com/meninbom/capturo)** | Captura de tela, OCR e gravação de GIF e vídeo para Windows num único `.exe` em C#. |
+| **[Caderno](https://github.com/meninbom/caderno-desktop)** | App desktop de anotações para Windows com tarefas, calendário, clipper e transcrição local de áudio. |
+| **[whatsapp-mcp-decider](https://github.com/meninbom/whatsapp-mcp-decider)** | Integração MCP de WhatsApp com camada de decisão para agentes. |
+| **[dominio-mcp](https://github.com/meninbom/dominio-mcp)** | Servidor MCP somente leitura para consulta ao banco SQL Anywhere via ODBC. |
 
-### 📫 Bora conversar
+<br>
 
-[![Site](https://img.shields.io/badge/kaua--melo.com-0b1214?style=for-the-badge&logo=googlechrome&logoColor=5eead4)](https://kaua-melo.com)
-[![Portfólio](https://img.shields.io/badge/Portfólio-0b1214?style=for-the-badge&logo=readdotcv&logoColor=5eead4)](https://portfolio.kaua-melo.com)
-[![E-mail](https://img.shields.io/badge/contato@mwllo.dev-0b1214?style=for-the-badge&logo=maildotru&logoColor=5eead4)](mailto:contato@mwllo.dev)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg">
+  <img alt="" src="./assets/divider-dark.svg" width="100%">
+</picture>
 
-<p align="center"><sub>“O vento apaga uma vela, mas aviva o fogo.” — tirado de <i>Antifrágil</i> · feito com ☕ e dados</sub></p>
+### Stack
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/stack-light.svg">
+  <img alt="TypeScript, JavaScript, Python, SQL, C#, HTML/CSS, Docker, Vercel, Git, Agents/MCP" src="./assets/stack-dark.svg" width="100%">
+</picture>
+
+### Contato
+
+[kaua-melo.com](https://kaua-melo.com) · [portfolio.kaua-melo.com](https://portfolio.kaua-melo.com) · [mwllo.dev](https://mwllo.dev) · [contato@mwllo.dev](mailto:contato@mwllo.dev)
+
+<br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg">
+  <img alt="Rodapé Kauã Melo" src="./assets/footer-dark.svg" width="100%">
+</picture>
