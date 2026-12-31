@@ -19,10 +19,10 @@ DATA = HERE / "profile-data.json"
 USER = "meninbom"
 
 THEMES = {
- "dark": dict(text="#e6edf3", soft="#c9d1d9", muted="#8b949e", line="#30363d", chip="#161b22", bg="#0d1117", accent="#ff3b44",
-              red=["#161b22","#3d0b0e","#6b1016","#a3161e","#e01f28","#ff4d55"]),
- "light": dict(text="#1f2328", soft="#31373d", muted="#59636e", line="#d1d9e0", chip="#f6f8fa", bg="#ffffff", accent="#cf1720",
-              red=["#ebedf0","#ffd3d5","#ff9ca1","#f2555c","#d81e27","#a0121a"]),
+ "dark": dict(text="#e6edf3", soft="#c9d1d9", muted="#8b949e", line="#30363d", chip="#161b22", bg="#0d1117", accent="#c084fc",
+              red=["#161b22", "#3b1764", "#5b21b6", "#7e3aed", "#a855f7", "#d8a4ff"]),
+ "light": dict(text="#1f2328", soft="#31373d", muted="#59636e", line="#d1d9e0", chip="#f6f8fa", bg="#ffffff", accent="#7e22ce",
+              red=["#ebedf0", "#ead5fd", "#d8b4fe", "#b56cf5", "#9333ea", "#6b21a8"]),
 }
 T = THEMES["dark"]
 DATA_CACHE = {}

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="470" height="181" viewBox="0 0 470 181" role="img" aria-label="Caderno: App de anotações com tarefas, calendário, clipper e transcrição local de áudio.">
+<title>Caderno: App de anotações com tarefas, calendário, clipper e transcrição local de áudio.</title>
+<style>
+text{font-family:'JetBrains Mono','Fira Code','SFMono-Regular',ui-monospace,Menlo,Consolas,'DejaVu Sans Mono',monospace}
+.t{fill:#e6edf3}.s{fill:#c9d1d9}.m{fill:#8b949e}.a{fill:#c084fc}
+.rise{animation:rise .65s ease-out backwards}
+.fade{animation:fade .7s ease-out backwards}
+.pop{transform-box:fill-box;transform-origin:center;animation:pop .6s ease-out backwards}
+@keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+@keyframes pop{from{opacity:0;transform:scale(.15)}to{opacity:1;transform:scale(1)}}
+.blink{animation:blink 1.4s steps(2) infinite}
+@keyframes blink{50%{opacity:.2}}
+.flow{animation:flow 2.4s linear infinite}
+@keyframes flow{to{stroke-dashoffset:-24}}
+
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<g class="rise" style="animation-delay:0.10s"><rect x="1.0" y="1.0" width="468.0" height="179.0" rx="8" fill="#161b22" stroke="#30363d"/><text x="18.0" y="34.0" font-size="18" class="t" text-anchor="start" font-weight="700" >Caderno</text><rect x="380.2" y="16.0" width="71.8" height="25.0" rx="4" fill="#0d1117" stroke="#30363d"/><text x="416.1" y="33.0" font-size="11.5" class="a" text-anchor="middle" >Windows</text><text x="18.0" y="68.0" font-size="14.5" class="s" text-anchor="start" >App de anotações com tarefas, calendário,</text><text x="18.0" y="89.0" font-size="14.5" class="s" text-anchor="start" >clipper e transcrição local de áudio.</text><circle cx="22" cy="153" r="4.5" fill="#a855f7"/><text x="33.0" y="158.0" font-size="12.5" class="s" text-anchor="start" >Notas</text><circle cx="96.0" cy="153" r="4.5" fill="#7e3aed"/><text x="107.0" y="158.0" font-size="12.5" class="s" text-anchor="start" >Áudio</text></g>
+</svg>
