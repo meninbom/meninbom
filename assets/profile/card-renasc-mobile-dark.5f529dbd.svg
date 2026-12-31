@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="400" viewBox="0 0 240 400" role="img" aria-label="Renasc: Projeto interativo sobre Renascimento, arte, estoicismo e história econômica.">
+<title>Renasc: Projeto interativo sobre Renascimento, arte, estoicismo e história econômica.</title>
+<style>
+text{font-family:'JetBrains Mono','Fira Code','SFMono-Regular',ui-monospace,Menlo,Consolas,'DejaVu Sans Mono',monospace}
+.t{fill:#e6edf3}.s{fill:#c9d1d9}.m{fill:#8b949e}.a{fill:#ff3b44}
+.rise{animation:rise .65s ease-out backwards}
+.fade{animation:fade .7s ease-out backwards}
+.pop{transform-box:fill-box;transform-origin:center;animation:pop .6s ease-out backwards}
+@keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+@keyframes pop{from{opacity:0;transform:scale(.15)}to{opacity:1;transform:scale(1)}}
+.blink{animation:blink 1.4s steps(2) infinite}
+@keyframes blink{50%{opacity:.2}}
+.flow{animation:flow 2.4s linear infinite}
+@keyframes flow{to{stroke-dashoffset:-24}}
+
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect x="1.0" y="1.0" width="238.0" height="398.0" rx="8" fill="#161b22" stroke="#30363d"/><text x="13.0" y="27.0" font-size="15" class="a" text-anchor="start" font-weight="700" >Interativo</text><text x="13.0" y="58.0" font-size="22" class="t" text-anchor="start" font-weight="700" >Renasc</text><text x="13.0" y="116.0" font-size="17" class="s" text-anchor="start" >Projeto interativo</text><text x="13.0" y="139.0" font-size="17" class="s" text-anchor="start" >sobre Renascimento,</text><text x="13.0" y="162.0" font-size="17" class="s" text-anchor="start" >arte, estoicismo e</text><text x="13.0" y="185.0" font-size="17" class="s" text-anchor="start" >história econômica.</text><text x="13.0" y="310.0" font-size="15" class="m" text-anchor="start" >Arte · História</text>
+</svg>

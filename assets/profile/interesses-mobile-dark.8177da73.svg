@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="376" viewBox="0 0 480 376" role="img" aria-label="Interesses fora do expediente">
+<title>Interesses fora do expediente</title>
+<style>
+text{font-family:'JetBrains Mono','Fira Code','SFMono-Regular',ui-monospace,Menlo,Consolas,'DejaVu Sans Mono',monospace}
+.t{fill:#e6edf3}.s{fill:#c9d1d9}.m{fill:#8b949e}.a{fill:#ff3b44}
+.rise{animation:rise .65s ease-out backwards}
+.fade{animation:fade .7s ease-out backwards}
+.pop{transform-box:fill-box;transform-origin:center;animation:pop .6s ease-out backwards}
+@keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+@keyframes pop{from{opacity:0;transform:scale(.15)}to{opacity:1;transform:scale(1)}}
+.blink{animation:blink 1.4s steps(2) infinite}
+@keyframes blink{50%{opacity:.2}}
+.flow{animation:flow 2.4s linear infinite}
+@keyframes flow{to{stroke-dashoffset:-24}}
+
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect x="4" y="16" width="14" height="14" rx="2" fill="#ff3b44"/><text x="28.0" y="29.0" font-size="23" class="t" text-anchor="start" font-weight="700" >fora do expediente</text><text x="4.0" y="66.0" font-size="16" class="a" text-anchor="start" >time</text><text x="4.0" y="94.0" font-size="20" class="s" text-anchor="start" >Santos FC</text><text x="4.0" y="142.0" font-size="16" class="a" text-anchor="start" >jogos</text><text x="4.0" y="170.0" font-size="20" class="s" text-anchor="start" >Counter-Strike</text><text x="4.0" y="218.0" font-size="16" class="a" text-anchor="start" >leitura</text><text x="4.0" y="246.0" font-size="20" class="s" text-anchor="start" >Antifrágil, do Nassim Taleb</text><text x="4.0" y="294.0" font-size="16" class="a" text-anchor="start" >também</text><text x="4.0" y="322.0" font-size="20" class="s" text-anchor="start" >Anime, Economia, Renascimento e</text><text x="4.0" y="350.0" font-size="20" class="s" text-anchor="start" >estoicismo</text>
+</svg>
