@@ -201,7 +201,7 @@ def cube(cx,cy):
 
 def hero():
  c,css=cube(150,160)
- b=c+pixels("KAUÃ",338,43,19,2)
+ b=c+pixels("KAUÃ",338,56,17,2)
  b+=group(tx(338,216,"CS Leader · Dados · IA · Web",21,bold=True),"rise",.5)
  b+=group(tx(338,246,"Lidero Customer Success, estudo Economia",16,"s")+tx(338,270,"e faço sites e ferramentas próprias.",16,"s"),"rise",.8)
  loc="Londrina, PR · kaua-melo.com"

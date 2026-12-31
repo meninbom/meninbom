@@ -1,5 +1,5 @@
 <p align="center">
-<picture><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="./assets/profile/hero-mobile-light.6b147036.svg" /><source media="(max-width: 600px)" srcset="./assets/profile/hero-mobile-dark.0e3e5032.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/profile/hero-light.b2b4f058.svg" /><img src="./assets/profile/hero-dark.93eab661.svg" width="100%" alt="Kauã Melo · CS Leader, dados, IA e web" /></picture>
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="./assets/profile/hero-mobile-light.6b147036.svg" /><source media="(max-width: 600px)" srcset="./assets/profile/hero-mobile-dark.0e3e5032.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/profile/hero-light.26404747.svg" /><img src="./assets/profile/hero-dark.434f71c7.svg" width="100%" alt="Kauã Melo · CS Leader, dados, IA e web" /></picture>
 </p>
 
 <p align="center">
