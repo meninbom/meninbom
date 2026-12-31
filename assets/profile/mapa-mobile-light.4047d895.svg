@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="863" viewBox="0 0 480 863" role="img" aria-label="mapa">
+<title>mapa</title>
+<style>
+text{font-family:'JetBrains Mono','Fira Code','SFMono-Regular',ui-monospace,Menlo,Consolas,'DejaVu Sans Mono',monospace}
+.t{fill:#1f2328}.s{fill:#31373d}.m{fill:#59636e}.a{fill:#7e22ce}
+.rise{animation:rise .65s ease-out backwards}
+.fade{animation:fade .7s ease-out backwards}
+.pop{transform-box:fill-box;transform-origin:center;animation:pop .6s ease-out backwards}
+@keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+@keyframes pop{from{opacity:0;transform:scale(.15)}to{opacity:1;transform:scale(1)}}
+.slide{animation:slide .55s ease-out backwards}
+@keyframes slide{from{opacity:0;transform:translateX(-16px)}to{opacity:1;transform:translateX(0)}}
+.fly{animation:fly 1.5s cubic-bezier(.2,.75,.25,1) backwards}
+@keyframes fly{0%{opacity:0;transform:translate(var(--x),var(--y))}15%{opacity:.55;transform:translate(var(--x),var(--y))}100%{opacity:1;transform:translate(0,0)}}
+.lit{animation:lit .9s ease-out backwards}
+@keyframes lit{0%{opacity:0;fill:#ead5fd}45%{opacity:1;fill:#d8b4fe}100%{opacity:1;fill:var(--final)}}
+.draw{animation:draw 1.2s ease-out backwards}
+@keyframes draw{from{stroke-dashoffset:var(--l)}to{stroke-dashoffset:0}}
+.flowdot{animation:flowdot 1.6s linear infinite}
+@keyframes flowdot{0%{opacity:0;transform:translateX(0)}20%{opacity:1}80%{opacity:1}100%{opacity:0;transform:translateX(10px)}}
+.flowdown{animation:flowdown 1.6s linear infinite}
+@keyframes flowdown{0%{opacity:0;transform:translateY(0)}20%{opacity:1}80%{opacity:1}100%{opacity:0;transform:translateY(12px)}}
+.pulse{animation:pulse 2s ease-in-out infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
+.blink{animation:blink 1.4s steps(2) infinite}
+@keyframes blink{50%{opacity:.2}}
+.flow{animation:flow 2.4s linear infinite}
+@keyframes flow{to{stroke-dashoffset:-24}}
+
+
+</style>
+<rect class="pop" x="4" y="16" width="14" height="14" rx="2" fill="#7e22ce"/><clipPath id="ty32"><rect x="27.0" y="1.4" width="0" height="39.1"><animate attributeName="width" values="0.0;14.0;28.1;42.1;56.1;136.1" dur="0.20s" begin="0.15s" fill="freeze" calcMode="discrete"/></rect></clipPath><g clip-path="url(#ty32)"><text x="28.0" y="29.0" font-size="23" class="t" text-anchor="start" font-weight="700" >mapa</text></g><g class="slide" style="animation-delay:0.15s"><rect x="2.0" y="49.0" width="476.0" height="157.0" rx="8" fill="#f6f8fa" stroke="#d1d9e0"/><text x="18.0" y="76.0" font-size="15" class="a" text-anchor="start" font-weight="700" >TRABALHO</text><text x="18.0" y="104.0" font-size="22" class="t" text-anchor="start" font-weight="700" >Dados e Customer Success</text><text x="18.0" y="134.0" font-size="19" class="s" text-anchor="start" >Mais de 1.200 clientes</text><text x="18.0" y="161.0" font-size="19" class="s" text-anchor="start" >Análise de cancelamentos com IA</text><text x="18.0" y="188.0" font-size="19" class="s" text-anchor="start" >CS Summit, novembro de 2026</text></g><rect class="flowdown" x="236" y="206" width="8" height="5" rx="1" fill="#7e22ce" style="animation-delay:0.00s"/><g class="slide" style="animation-delay:0.30s"><rect x="2.0" y="218.0" width="476.0" height="157.0" rx="8" fill="#f6f8fa" stroke="#d1d9e0"/><text x="18.0" y="245.0" font-size="15" class="a" text-anchor="start" font-weight="700" >WEB</text><text x="18.0" y="273.0" font-size="22" class="t" text-anchor="start" font-weight="700" >Sites e textos</text><text x="18.0" y="303.0" font-size="19" class="s" text-anchor="start" >mwllo.dev: sites sob medida</text><text x="18.0" y="330.0" font-size="19" class="s" text-anchor="start" >kaua-melo.com: economia, tech e IA</text><text x="18.0" y="357.0" font-size="19" class="s" text-anchor="start" >Portfólio profissional</text></g><rect class="flowdown" x="236" y="375" width="8" height="5" rx="1" fill="#7e22ce" style="animation-delay:0.20s"/><g class="slide" style="animation-delay:0.45s"><rect x="2.0" y="387.0" width="476.0" height="130.0" rx="8" fill="#f6f8fa" stroke="#d1d9e0"/><text x="18.0" y="414.0" font-size="15" class="a" text-anchor="start" font-weight="700" >INTERATIVOS</text><text x="18.0" y="442.0" font-size="22" class="t" text-anchor="start" font-weight="700" >Economia e história</text><text x="18.0" y="472.0" font-size="19" class="s" text-anchor="start" >Mercado Vivo: simulação de mercado</text><text x="18.0" y="499.0" font-size="19" class="s" text-anchor="start" >Renasc: arte, história e estoicismo</text></g><rect class="flowdown" x="236" y="517" width="8" height="5" rx="1" fill="#7e22ce" style="animation-delay:0.40s"/><g class="slide" style="animation-delay:0.60s"><rect x="2.0" y="529.0" width="476.0" height="157.0" rx="8" fill="#f6f8fa" stroke="#d1d9e0"/><text x="18.0" y="556.0" font-size="15" class="a" text-anchor="start" font-weight="700" >DESKTOP</text><text x="18.0" y="584.0" font-size="22" class="t" text-anchor="start" font-weight="700" >Apps próprios</text><text x="18.0" y="614.0" font-size="19" class="s" text-anchor="start" >Orquestra: diagramas animados</text><text x="18.0" y="641.0" font-size="19" class="s" text-anchor="start" >Capturo: captura e gravação</text><text x="18.0" y="668.0" font-size="19" class="s" text-anchor="start" >Caderno: notas e tarefas</text></g><rect class="flowdown" x="236" y="686" width="8" height="5" rx="1" fill="#7e22ce" style="animation-delay:0.60s"/><g class="slide" style="animation-delay:0.75s"><rect x="2.0" y="698.0" width="476.0" height="157.0" rx="8" fill="#f6f8fa" stroke="#d1d9e0"/><text x="18.0" y="725.0" font-size="15" class="a" text-anchor="start" font-weight="700" >AGENTES</text><text x="18.0" y="753.0" font-size="22" class="t" text-anchor="start" font-weight="700" >IA e automações</text><text x="18.0" y="783.0" font-size="19" class="s" text-anchor="start" >skills: Claude, Cursor e Codex</text><text x="18.0" y="810.0" font-size="19" class="s" text-anchor="start" >WhatsApp MCP</text><text x="18.0" y="837.0" font-size="19" class="s" text-anchor="start" >dominio-mcp: somente leitura</text></g>
+</svg>

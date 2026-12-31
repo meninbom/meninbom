@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="42" viewBox="0 0 960 42" role="img" aria-label="vitrine">
+<title>vitrine</title>
+<style>
+text{font-family:'JetBrains Mono','Fira Code','SFMono-Regular',ui-monospace,Menlo,Consolas,'DejaVu Sans Mono',monospace}
+.t{fill:#e6edf3}.s{fill:#c9d1d9}.m{fill:#8b949e}.a{fill:#c084fc}
+.rise{animation:rise .65s ease-out backwards}
+.fade{animation:fade .7s ease-out backwards}
+.pop{transform-box:fill-box;transform-origin:center;animation:pop .6s ease-out backwards}
+@keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+@keyframes pop{from{opacity:0;transform:scale(.15)}to{opacity:1;transform:scale(1)}}
+.slide{animation:slide .55s ease-out backwards}
+@keyframes slide{from{opacity:0;transform:translateX(-16px)}to{opacity:1;transform:translateX(0)}}
+.fly{animation:fly 1.5s cubic-bezier(.2,.75,.25,1) backwards}
+@keyframes fly{0%{opacity:0;transform:translate(var(--x),var(--y))}15%{opacity:.55;transform:translate(var(--x),var(--y))}100%{opacity:1;transform:translate(0,0)}}
+.lit{animation:lit .9s ease-out backwards}
+@keyframes lit{0%{opacity:0;fill:#3b1764}45%{opacity:1;fill:#5b21b6}100%{opacity:1;fill:var(--final)}}
+.draw{animation:draw 1.2s ease-out backwards}
+@keyframes draw{from{stroke-dashoffset:var(--l)}to{stroke-dashoffset:0}}
+.flowdot{animation:flowdot 1.6s linear infinite}
+@keyframes flowdot{0%{opacity:0;transform:translateX(0)}20%{opacity:1}80%{opacity:1}100%{opacity:0;transform:translateX(10px)}}
+.flowdown{animation:flowdown 1.6s linear infinite}
+@keyframes flowdown{0%{opacity:0;transform:translateY(0)}20%{opacity:1}80%{opacity:1}100%{opacity:0;transform:translateY(12px)}}
+.pulse{animation:pulse 2s ease-in-out infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
+.blink{animation:blink 1.4s steps(2) infinite}
+@keyframes blink{50%{opacity:.2}}
+.flow{animation:flow 2.4s linear infinite}
+@keyframes flow{to{stroke-dashoffset:-24}}
+
+
+</style>
+<rect class="pop" x="4" y="16" width="12" height="12" rx="2" fill="#c084fc"/><g class="fade" style="animation-delay:0.05s"><text x="25.0" y="28.0" font-size="17" class="t" text-anchor="start" font-weight="700" >vitrine</text></g><clipPath id="ty41"><rect x="111.1" y="12.4" width="0" height="22.1"><animate attributeName="width" values="0.0;7.9;15.9;23.8;31.7;39.6;47.6;55.5;63.4;71.4;79.3;87.2;95.2;103.1;111.0;118.9;126.9;134.8;142.7;150.7;158.6;166.5;174.5;182.4;190.3;198.2;206.2;214.1;222.0;230.0;237.9;245.8;253.8;261.7;269.6;277.6;285.5;365.5" dur="0.65s" begin="0.25s" fill="freeze" calcMode="discrete"/></rect></clipPath><g clip-path="url(#ty41)"><text x="112.1" y="28.0" font-size="13" class="m" text-anchor="start" >open https://portfolio.kaua-melo.com</text></g>
+</svg>
