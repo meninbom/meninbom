@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="43" viewBox="0 0 480 43" role="img" aria-label="vitrine">
+<title>vitrine</title>
+<style>
+text{font-family:'JetBrains Mono','Fira Code','SFMono-Regular',ui-monospace,Menlo,Consolas,'DejaVu Sans Mono',monospace}
+.t{fill:#1f2328}.s{fill:#31373d}.m{fill:#59636e}.a{fill:#7e22ce}
+.rise{animation:rise .65s ease-out backwards}
+.fade{animation:fade .7s ease-out backwards}
+.pop{transform-box:fill-box;transform-origin:center;animation:pop .6s ease-out backwards}
+@keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+@keyframes pop{from{opacity:0;transform:scale(.15)}to{opacity:1;transform:scale(1)}}
+.slide{animation:slide .55s ease-out backwards}
+@keyframes slide{from{opacity:0;transform:translateX(-16px)}to{opacity:1;transform:translateX(0)}}
+.fly{animation:fly 1.5s cubic-bezier(.2,.75,.25,1) backwards}
+@keyframes fly{0%{opacity:0;transform:translate(var(--x),var(--y))}15%{opacity:.55;transform:translate(var(--x),var(--y))}100%{opacity:1;transform:translate(0,0)}}
+.lit{animation:lit .9s ease-out backwards}
+@keyframes lit{0%{opacity:0;fill:#ead5fd}45%{opacity:1;fill:#d8b4fe}100%{opacity:1;fill:var(--final)}}
+.draw{animation:draw 1.2s ease-out backwards}
+@keyframes draw{from{stroke-dashoffset:var(--l)}to{stroke-dashoffset:0}}
+.flowdot{animation:flowdot 1.6s linear infinite}
+@keyframes flowdot{0%{opacity:0;transform:translateX(0)}20%{opacity:1}80%{opacity:1}100%{opacity:0;transform:translateX(10px)}}
+.flowdown{animation:flowdown 1.6s linear infinite}
+@keyframes flowdown{0%{opacity:0;transform:translateY(0)}20%{opacity:1}80%{opacity:1}100%{opacity:0;transform:translateY(12px)}}
+.pulse{animation:pulse 2s ease-in-out infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
+.blink{animation:blink 1.4s steps(2) infinite}
+@keyframes blink{50%{opacity:.2}}
+.flow{animation:flow 2.4s linear infinite}
+@keyframes flow{to{stroke-dashoffset:-24}}
+
+
+</style>
+<rect class="pop" x="4" y="16" width="14" height="14" rx="2" fill="#7e22ce"/><clipPath id="ty44"><rect x="27.0" y="1.4" width="0" height="39.1"><animate attributeName="width" values="0.0;14.0;28.1;42.1;56.1;70.1;84.2;98.2;178.2" dur="0.20s" begin="0.15s" fill="freeze" calcMode="discrete"/></rect></clipPath><g clip-path="url(#ty44)"><text x="28.0" y="29.0" font-size="23" class="t" text-anchor="start" font-weight="700" >vitrine</text></g>
+</svg>
