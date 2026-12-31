@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="42" viewBox="0 0 960 42" role="img" aria-label="open source">
+<title>open source</title>
+<style>
+text{font-family:'JetBrains Mono','Fira Code','SFMono-Regular',ui-monospace,Menlo,Consolas,'DejaVu Sans Mono',monospace}
+.t{fill:#1f2328}.s{fill:#31373d}.m{fill:#59636e}.a{fill:#7e22ce}
+.rise{animation:rise .65s ease-out backwards}
+.fade{animation:fade .7s ease-out backwards}
+.pop{transform-box:fill-box;transform-origin:center;animation:pop .6s ease-out backwards}
+@keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+@keyframes pop{from{opacity:0;transform:scale(.15)}to{opacity:1;transform:scale(1)}}
+.blink{animation:blink 1.4s steps(2) infinite}
+@keyframes blink{50%{opacity:.2}}
+.flow{animation:flow 2.4s linear infinite}
+@keyframes flow{to{stroke-dashoffset:-24}}
+
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect x="4" y="16" width="12" height="12" rx="2" fill="#7e22ce"/><text x="25.0" y="28.0" font-size="17" class="t" text-anchor="start" font-weight="700" >open source</text><g class="fade" style="animation-delay:0.20s"><text x="153.3" y="28.0" font-size="13" class="m" text-anchor="start" >ls ~/ferramentas</text></g>
+</svg>
